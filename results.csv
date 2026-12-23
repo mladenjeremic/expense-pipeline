@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document includes alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,The software expense of 480.00 EUR is over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance.
+3,accommodation,110.00,APPROVED,"The document from Hotel Centar Lux matches the claimed 110.00 EUR. The room costs 110.00 EUR per night for 1 night(s), within the 120 EUR limit."
+4,meal,60.00,APPROVED,"The document from Terasa Restaurant matches the claimed 60.00 EUR. Meal with client Omega Ltd, within the 80 EUR limit."
+5,services,150.00,APPROVED,The document from Sunce Hotel matches the claimed 150.00 EUR. The services expense is within the 200 EUR limit and has a clear business purpose.
+6,meal,25.00,APPROVED,The document from Mala Kuhinja Bistro matches the claimed 25.00 EUR. The meal is within the 30 EUR limit.
+7,software,80.00,APPROVED,The document from Travel Tech d.o.o. matches the claimed 80.00 EUR. The software expense is within the 200 EUR limit and has a clear business purpose.
+8,meal,18.00,MANUAL_REVIEW,The same document (33311/2026) is also attached to claim 23. Check which claim is valid and that the expense is paid only once.
+9,meal,95.00,REJECTED,"The client meal costs 95.00 EUR, over the 80 EUR limit."
+10,equipment,90.00,REJECTED,"The document includes personal items (Wireless game controller, Video game, sports simulation), which are not reimbursed. The claim has no clear business purpose (description: ""Headset for online meetings"")."
+11,services,60.00,REJECTED,"The claim has no clear business purpose (description: ""misc"")."
+12,equipment,200.00,APPROVED,The document from Office Market d.o.o. matches the claimed 200.00 EUR. The equipment expense is within the 200 EUR limit and has a clear business purpose.
+13,transport,10.00,REJECTED,The claimed amount of 30.00 EUR does not match the document total of 10.00 EUR.
+14,software,49.00,APPROVED,The document from DesignKit Studio OÜ matches the claimed 49.00 EUR. The software expense is within the 200 EUR limit and has a clear business purpose.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note or refund from TechShop d.o.o.. Check which original expense it belongs to and whether that expense was already reimbursed.
+16,accommodation,115.00,APPROVED,"The document from Hotel Alpenblick matches the claimed 115.00 EUR. The room costs 115.00 EUR per night for 1 night(s), within the 120 EUR limit."
+17,accommodation,140.00,APPROVED,"The document from Hotel Centar Lux matches the claimed 140.00 EUR. The room costs 110.00 EUR per night for 1 night(s), within the 120 EUR limit."
+18,equipment,450.00,MANUAL_REVIEW,The equipment expense of 450.00 EUR is over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance.
+19,meal,24.80,APPROVED,"The document from The Brew Café matches the claimed 24.80 EUR. Meal with client Muller GmbH, within the 80 EUR limit."
+20,transport,14.00,APPROVED,The document from Taxi Brzi d.o.o. matches the claimed 14.00 EUR. The taxi ride was for business.
+21,services,40.00,MANUAL_REVIEW,The same document (32782/2026) is also attached to claim 25. Check which claim is valid and that the expense is paid only once.
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night for 2 night(s), over the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,The same document (33311/2026) is also attached to claim 8. Check which claim is valid and that the expense is paid only once.
+24,transport,9.00,APPROVED,The document from Airport Express Bus Kft. matches the claimed 9.00 EUR. Public transport is always approved.
+25,services,40.00,MANUAL_REVIEW,The same document (32782/2026) is also attached to claim 21. Check which claim is valid and that the expense is paid only once.
+26,services,150.00,APPROVED,The document from EduPoint d.o.o. matches the claimed 150.00 EUR. The services expense is within the 200 EUR limit and has a clear business purpose.
+27,services,100.00,APPROVED,The document from Rec Translation Agency matches the claimed 100.00 EUR. The services expense is within the 200 EUR limit and has a clear business purpose.
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, over the 30 EUR limit."
+29,other,45.00,REJECTED,"The claim has no clear business purpose (description: ""Expenses"")."
+30,equipment,530.00,MANUAL_REVIEW,The equipment expense of 530.00 EUR is over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance.
+31,services,35.00,APPROVED,The document from Coworking Hub Ljubljana d.o.o. matches the claimed 35.00 EUR. The services expense is within the 200 EUR limit and has a clear business purpose.
+32,transport,12.00,APPROVED,The document from AutoLinija Sever d.o.o. matches the claimed 12.00 EUR. Public transport is always approved.
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride was at 03:10 at night, which is unusual for the stated purpose ""Taxi, business meeting"". Ask the employee to confirm that the ride was for business."
+34,equipment,150.00,APPROVED,The document from TechShop d.o.o. matches the claimed 150.00 EUR. The equipment expense is within the 200 EUR limit and has a clear business purpose.
+35,software,-12.00,MANUAL_REVIEW,This is a credit note or refund from CloudNote Ltd. Check which original expense it belongs to and whether that expense was already reimbursed.
+36,services,120.00,APPROVED,The document from Voznja Car Dealership Ltd matches the claimed 120.00 EUR. The services expense is within the 200 EUR limit and has a clear business purpose.
+37,transport,59.90,APPROVED,The document from RailConnect GmbH matches the claimed 59.90 EUR. Public transport is always approved.
+38,software,12.00,APPROVED,The document from CloudNote Ltd matches the claimed 12.00 EUR. The software expense is within the 200 EUR limit and has a clear business purpose.
+39,transport,30.00,APPROVED,The document from GSP Linija d.o.o. matches the claimed 30.00 EUR. Public transport is always approved.
+40,meal,6.00,APPROVED,The document from Zlatni Klas Bakery matches the claimed 6.00 EUR. The meal is within the 30 EUR limit.
